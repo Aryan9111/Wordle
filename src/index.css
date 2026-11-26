@@ -1,0 +1,21 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background:
+    radial-gradient(circle at 20% 20%, #244536 0%, transparent 35%),
+    radial-gradient(circle at 80% 80%, #1d4032 0%, transparent 35%),
+    linear-gradient(135deg, #0c1712, #14261c, #0b1712);
+  color: #edf6ee;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
